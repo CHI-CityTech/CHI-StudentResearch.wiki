@@ -4,7 +4,7 @@ This Wiki documents and describes all student research activities under the supe
 
 Currently, we also link to parts of the repository that are not yet in the Wiki.  
 
-[CHI GitHub Onboarding and Tutorial Document]()
+[CHI GitHub Onboarding and Tutorial Document](https://github.com/CHI-CityTech/StudentResearch/wiki/Tutorial-GitHub-Onboarding-&-Project-Management)
 
 
 Research Projects 
