@@ -20,13 +20,13 @@ This tutorial is designed to help BSP team members:
 
 | **Section** | **Description** |
 |------------|----------------|
-| [**1. What is GitHub?**](https://github.com/CHI-CityTech/StudentResearch/wiki/Tutorial-GitHub-Onboarding-%26-Project-Management/_edit#1-what-is-github) | Overview of GitHub and the components we will be using|
-| **2. Understanding the CHI GitHub Structure** | Overview of repositories and their roles in BSP projects. |
-| **3. Getting Started with GitHub** | Step-by-step guide to creating an account and joining the CHI_CityTech organization. |
-| **4. Creating Custom Issue Templates** | Instructions for setting up Weekly Report and Task templates for consistency. |
-| **5. Managing Tasks with GitHub Projects** | How to create Issues, track progress, and use Project Boards effectively. |
-| **6. Using GitHub Discussions & Wiki** | How to participate in discussions and document work in the Wiki. |
-| **7. Final Thoughts & Next Steps** | Checklist for onboarding completion and future integration efforts. |
+| [**1. What is GitHub?**](https://github.com/CHI-CityTech/StudentResearch/wiki/Tutorial-GitHub-Onboarding-&-Project-Management#1-what-is-github) | Overview of GitHub and the components we will be using|
+| [**2. Understanding the CHI GitHub Structure**](#) | Overview of repositories and their roles in BSP projects. |
+| [**3. Getting Started with GitHub**](#) | Step-by-step guide to creating an account and joining the CHI_CityTech organization. |
+| [**4. Creating Custom Issue Templates**](#) | Instructions for setting up Weekly Report and Task templates for consistency. |
+| [**5. Managing Tasks with GitHub Projects**](#) | How to create Issues, track progress, and use Project Boards effectively. |
+| [**6. Using GitHub Discussions & Wiki**](#) | How to participate in discussions and document work in the Wiki. |
+| [**7. Final Thoughts & Next Steps**](*) | Checklist for onboarding completion and future integration efforts. |
 
 By the end of this tutorial, you’ll be equipped with the essential skills to **navigate, contribute, and manage your work within the BSP GitHub environment**. 🚀  
 
