@@ -16,7 +16,23 @@ This tutorial is designed to help BSP team members:
 
 ---
 
-## **What is GitHub?**  
+## **What’s in This Document?**  
+
+| **Section** | **Description** |
+|------------|----------------|
+| [**1. What is GitHub?**](https://github.com/CHI-CityTech/StudentResearch/wiki/Tutorial-GitHub-Onboarding-%26-Project-Management/_edit#1-what-is-github) | Overview of GitHub and the components we will be using|
+| **2. Understanding the CHI GitHub Structure** | Overview of repositories and their roles in BSP projects. |
+| **3. Getting Started with GitHub** | Step-by-step guide to creating an account and joining the CHI_CityTech organization. |
+| **4. Creating Custom Issue Templates** | Instructions for setting up Weekly Report and Task templates for consistency. |
+| **5. Managing Tasks with GitHub Projects** | How to create Issues, track progress, and use Project Boards effectively. |
+| **6. Using GitHub Discussions & Wiki** | How to participate in discussions and document work in the Wiki. |
+| **7. Final Thoughts & Next Steps** | Checklist for onboarding completion and future integration efforts. |
+
+By the end of this tutorial, you’ll be equipped with the essential skills to **navigate, contribute, and manage your work within the BSP GitHub environment**. 🚀  
+
+
+
+## **1. What is GitHub?**  
 
 GitHub is a **platform for version control and collaboration**, primarily used for managing code, but also widely applied in research, documentation, and project management.  
 
@@ -35,16 +51,19 @@ Before diving in, here’s a quick **overview of the GitHub components** we’ll
 
 ### **Repositories**
 A **repository (repo)** is a storage space for code, documents, and project files.  
-- Each **BSP repository** houses materials for a specific project (e.g., Blended Reality Performance, Shadow Puppet Unreal).  
+- Each **CHI repository** houses materials for a specific project (e.g., Blended Reality Performance, Shadow Puppet Unreal).  
 - Files and folders are structured to allow version control and team collaboration.  
-- BSP team member will use one or more repositories for their research and project activities.
+- CHI team members will use one or more repositories for their research and project activities.
+- A list of repositories can be found on the [CHI repository page](https://github.com/orgs/CHI-CityTech/repositories).  
+- More specific information about the repository structure and active repositories can be found on the [.github README](https://github.com/CHI-CityTech/.github/blob/main/README.md). 
 
 ### **GitHub Projects**
 A **GitHub Project** is a code sharing and project management tool used for tracking Issues and managing workflow.  
 - The tool has multiple views, allowing for different types of visualization.
 - The primary view will be a [**Kanban-style task board**](https://en.wikipedia.org/wiki/Kanban_board)
 - BSP team members will use **GitHub Projects** to organize tasks and monitor progress.  
-- Tasks are represented as **Issues**, which move through different project stages (`To Do`, `In Progress`, `Completed`).  
+- Tasks are represented as **Issues**, which move through different project stages (`To Do`, `In Progress`, `Completed`). 
+- Each member will be assigned to a separate project (or a team project, with multiple people).   
 
 ### **Issues**
 An **Issue** is a **task, bug report, or discussion item** within a repository.  
@@ -52,7 +71,8 @@ An **Issue** is a **task, bug report, or discussion item** within a repository.
 - Issues can be labeled, assigned to team members, and added to a Project Board.  
 
 ### **Branches**
-A GitHub repository may be used by many people.  Because of this, it is possible for someone to overwrite another's work. For this reason we use 
+A GitHub repository may be used by many people.  Because of this, it is possible for someone to overwrite another's work. For this reason we use separate branches, and is one of the more powerful Git features. 
+
 A **branch** is a separate version of a repository used to make changes without affecting the main version.  
 - Team members will **create branches** to work on new features or documentation.  
 - Once changes are finalized, they are merged back into the **main branch** using a Pull Request.  
@@ -76,19 +96,6 @@ The **GitHub Wiki** is a **structured documentation space** where teams can stor
 - Each BSP project will maintain a Wiki for easy access to project knowledge.  
 
 ---
-
-## **What’s in This Document?**  
-
-| **Section** | **Description** |
-|------------|----------------|
-| **1. Understanding the CHI GitHub Structure** | Overview of repositories and their roles in BSP projects. |
-| **2. Getting Started with GitHub** | Step-by-step guide to creating an account and joining the CHI_CityTech organization. |
-| **3. Creating Custom Issue Templates** | Instructions for setting up Weekly Report and Task templates for consistency. |
-| **4. Managing Tasks with GitHub Projects** | How to create Issues, track progress, and use Project Boards effectively. |
-| **5. Using GitHub Discussions & Wiki** | How to participate in discussions and document work in the Wiki. |
-| **6. Final Thoughts & Next Steps** | Checklist for onboarding completion and future integration efforts. |
-
-By the end of this tutorial, you’ll be equipped with the essential skills to **navigate, contribute, and manage your work within the BSP GitHub environment**. 🚀  
 
 
 
