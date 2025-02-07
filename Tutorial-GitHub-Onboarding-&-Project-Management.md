@@ -103,7 +103,7 @@ The **GitHub Wiki** is a **structured documentation space** where teams can stor
 
 
 
-## **1. Understanding the CHI GitHub Structure**  
+## **2. Understanding the CHI GitHub Structure**  
 The **CHI_CityTech GitHub Organization** serves as the central hub for BSP and related projects. Each team member will contribute to repositories using a structured workflow involving Issues, Branches, Commits, and Pull Requests.
 
 ### **Key CHI & BSP Repositories**  
@@ -141,7 +141,7 @@ The **CHI_CityTech GitHub Organization** serves as the central hub for BSP and r
 
 ---
 
-## **2. Getting Started with GitHub**  
+## **3. Getting Started with GitHub**  
 ✅ **Goal:** Ensure all BSP team members have GitHub accounts and access to the CHI_CityTech organization.  
 
 ### **Step 1: Create a GitHub Account**  
@@ -157,7 +157,7 @@ The **CHI_CityTech GitHub Organization** serves as the central hub for BSP and r
 
 ---
 
-## **3. Creating Custom Issue Templates**  
+## **4. Creating Custom Issue Templates**  
 ✅ **Goal:** Standardize task reporting and project updates through **custom Issue templates**.
 
 ### **Step 1: Create an Issue Template Directory**  
