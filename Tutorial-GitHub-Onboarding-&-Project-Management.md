@@ -5,7 +5,7 @@
 Welcome to the **CHI-CityTech GitHub Onboarding & Project Management Tutorial**. This guide will walk you through the process of setting up and managing your work in the **CHI-CityTech GitHub Organization**, ensuring smooth collaboration and efficient tracking of tasks.  
 
 ### **Purpose of This Guide**  
-This tutorial is designed to help BSP team members:  
+This tutorial is designed to help CHI team members:  
 - **Onboard onto GitHub** and gain access to the necessary repositories.  
 - **Understand the CHI GitHub structure** and how different repositories support various projects.  
 - **Set up Issue Templates** to standardize weekly reports and task assignments.  
