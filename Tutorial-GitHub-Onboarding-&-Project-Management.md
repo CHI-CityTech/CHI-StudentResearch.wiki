@@ -2,10 +2,10 @@
 
 ## **Introduction**  
 
-Welcome to the **BSP GitHub Onboarding & Project Management Tutorial**. This guide will walk you through the process of setting up and managing your work in the **CHI_CityTech GitHub Organization**, ensuring smooth collaboration and efficient tracking of tasks.  
+Welcome to the **CHI GitHub Onboarding & Project Management Tutorial**. This guide will walk you through the process of setting up and managing your work in the **CHI_CityTech GitHub Organization**, ensuring smooth collaboration and efficient tracking of tasks.  
 
 ### **Purpose of This Guide**  
-This tutorial is designed to help BSP team members:  
+This tutorial is designed to help CHI team members:  
 - **Onboard onto GitHub** and gain access to the necessary repositories.  
 - **Understand the CHI GitHub structure** and how different repositories support various projects.  
 - **Set up Issue Templates** to standardize weekly reports and task assignments.  
@@ -31,10 +31,9 @@ This tutorial is designed to help BSP team members:
 By the end of this tutorial, you’ll be equipped with the essential skills to **navigate, contribute, and manage your work within the BSP GitHub environment**. 🚀  
 
 
-
 ## **1. What is GitHub?**  
 
-GitHub is a **platform for version control and collaboration**, primarily used for managing code, but also widely applied in research, documentation, and project management.  
+[GitHub](https://github.com/about) is a **platform for version control and collaboration**, primarily used for managing code, but also widely applied in research, documentation, and project management.  
 
 ### **Key Features of GitHub**  
 - **Version Control:** GitHub allows teams to track changes to files over time, preventing data loss and enabling collaboration.  
@@ -47,8 +46,34 @@ GitHub is widely used in software development, research, education, and digital 
 
 ## **Key GitHub Components Used in BSP**  
 
-Before diving in, here’s a quick **overview of the GitHub components** we’ll be using in the BSP project:  
+Before diving in, here’s a quick **overview of the GitHub components** we’ll be using in the BSP project: 
 
+## **GitHub Components & Basic Actions**  
+
+### **GitHub Components**  
+
+
+| **GitHub Component**| **Description** |
+|----------------------------------|----------------|
+| **Repository** | A storage space for project files, code, and documentation. Repositories are organized by Activity. Each repository contains Issues, Branches, and Project tracking. |
+| **Project** | A management tool used to track Issues and organize workflow. Each person or team will have their own Project. |
+| **Issue** | A task, assignment, or other "to-do" associated with a specific repository that can be assigned to one or more individuals. Issues and progress are tracked within the appropriate Project. |
+| **Branch** | A separate version of a repository used for making changes safely. This allows each person to work independently and merge changes when ready. |
+| **Discussion** | A forum-like space for brainstorming, Q&A, and team-wide communication. |
+| **Wiki** | A structured documentation area for storing project knowledge and guidelines. |
+
+
+### **Basic GitHub Actions**  
+
+| **GitHub Action** | **Description** |
+|--------------|----------------|
+| **Create a Branch** | Creates a separate version of the repository for working on changes without affecting the main version. |
+| **Commit a Change** | Saves changes with a historical record, allowing for version tracking and restoration if needed. |
+| **Push a Change** | Uploads local changes to GitHub, updating the repository with new commits. |
+| **Make a Pull Request (PR)** | Proposes merging changes from one branch into another for review and approval. |
+| **Create an Issue** | Logs a new task, assignment, or discussion item in a repository for tracking progress. | 
+
+## **GitHub Components Overview**  
 ### **Repositories**
 A **repository (repo)** is a storage space for code, documents, and project files.  
 - Each **CHI repository** houses materials for a specific project (e.g., Blended Reality Performance, Shadow Puppet Unreal).  
