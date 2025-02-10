@@ -48,6 +48,29 @@ GitHub is widely used in software development, research, education, and digital 
 ## **Key GitHub Components Used in BSP**  
 
 Before diving in, here’s a quick **overview of the GitHub components** we’ll be using in the BSP project:  
+## **GitHub Components & Basic Actions**  
+
+### **GitHub Components**  
+
+
+| **GitHub Component**| **Description** |
+|----------------------------------|----------------|
+| **Repository** | A storage space for project files, code, and documentation. Repositories are organized by Activity. Each repository contains Issues, Branches, and Project tracking. |
+| **Project** | A management tool used to track Issues and organize workflow. Each person or team will have their own Project. |
+| **Issue** | A task, assignment, or other "to-do" associated with a specific repository that can be assigned to one or more individuals. Issues and progress are tracked within the appropriate Project. |
+| **Branch** | A separate version of a repository used for making changes safely. This allows each person to work independently and merge changes when ready. |
+| **Discussion** | A forum-like space for brainstorming, Q&A, and team-wide communication. |
+| **Wiki** | A structured documentation area for storing project knowledge and guidelines. |
+
+### **Basic GitHub Actions**  
+
+| **GitHub Action** | **Description** |
+|--------------|----------------|
+| **Create a Branch** | Creates a separate version of the repository for working on changes without affecting the main version. |
+| **Commit a Change** | Saves changes with a historical record, allowing for version tracking and restoration if needed. |
+| **Push a Change** | Uploads local changes to GitHub, updating the repository with new commits. |
+| **Make a Pull Request (PR)** | Proposes merging changes from one branch into another for review and approval. |
+| **Create an Issue** | Logs a new task, assignment, or discussion item in a repository for tracking progress. | 
 
 ### **Repositories**
 A **repository (repo)** is a storage space for code, documents, and project files.  
