@@ -55,6 +55,7 @@ Before diving in, here’s a quick **overview of the GitHub components** we’ll
 
 | **GitHub Component**| **Description** |
 |----------------------------------|----------------|
+| **Team** | A group of organization members with shared permissions for collaboration on repositories, projects, and discussions. |
 | **Repository** | A storage space for project files, code, and documentation. Repositories are organized by Activity. Each repository contains Issues, Branches, and Project tracking. |
 | **Project** | A management tool used to track Issues and organize workflow. Each person or team will have their own Project. |
 | **Issue** | A task, assignment, or other "to-do" associated with a specific repository that can be assigned to one or more individuals. Issues and progress are tracked within the appropriate Project. |
