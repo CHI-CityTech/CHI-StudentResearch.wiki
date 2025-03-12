@@ -18,6 +18,7 @@ All research participants are required to register for the following application
    - **Naming Guidelines**: Use a professional and specific username that identifies you. Avoid usernames like "catfancypants" or similar.
      - Example: "JohnSmith_CHI" or "JSmith_2025"
    - **Report Your ID**: Submit your GitHub username to the CHI admin team.
+     - Once CHI receives your User Name, we will add you to the GitHub CHI-CityTech Organization.  
 
 2. **Zotero**
    - **Purpose**: Collaborative reference management and citation sharing for research.
