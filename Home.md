@@ -9,5 +9,5 @@ Currently, we also link to parts of the repository that are not yet in the Wiki.
 
 Research Projects 
 - Fall 2024  
-- Spring 2025
+- [Spring 2025](https://github.com/CHI-CityTech/StudentResearch/wiki/2025-Spring-Researchers)
 
