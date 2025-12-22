@@ -61,12 +61,12 @@ All research participants are required to register for the following application
 ### **Important Notes**
 - **User ID Professionalism**: All usernames must clearly identify you. Avoid vague or informal names that could create confusion.
 - **Multiple Steps in Registration**: Some platforms, such as GitHub and Zotero, may require email verification or additional configuration. Ensure you complete all steps in the registration process.
-- **Reporting IDs**: After completing registration, compile your user IDs and email them to the CHI admin team at [admin_email@example.com]. Use the subject line "User ID Submission for CHI Research."
+- **Reporting IDs**: After completing registration, compile your user IDs and email them to the CHI admin team at [dsmith@citytech.cuny.edu]. Use the subject line "User ID Submission for CHI Research."
 - **Ongoing Communication**: Discord will serve as the primary platform for announcements and discussions. Please ensure notifications are enabled.
 
 ---
 
 ### **Support and Assistance**
-If you encounter any issues during the registration process or have questions about the platforms, please contact the CHI admin team at [support_email@example.com]. We’re here to assist you and ensure a smooth onboarding experience.
+If you encounter any issues during the registration process or have questions about the platforms, please contact the CHI admin team at [dsmith@citytech.cuny.edu]. We’re here to assist you and ensure a smooth onboarding experience.
 
 Thank you for your cooperation and welcome to the CHI research team! We’re excited to collaborate with you on these impactful projects.
