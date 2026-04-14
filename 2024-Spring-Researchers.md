@@ -1,3 +1,12 @@
+## Spring 2024 
+### Research Teams
+This section details each CHI team and their research focus.  
+
+**CHI-UberTeam**
+All members of this semester's research belong to the CHI Uber-team.  
+
+
+
 # UX Research
 
 The Anti-Hate Initiative UX Research project aims to identify effective ways to engage students in anti-hate programs and events. Through methods like interviews, field research, and usability testing, the team examines user motivations, concerns, and access needs. The findings are applied to refine event experiences and improve digital platforms to boost awareness and participation.
