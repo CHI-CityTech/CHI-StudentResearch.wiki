@@ -8,6 +8,6 @@ Currently, we also link to parts of the repository that are not yet in the Wiki.
 
 
 Research Projects 
-- Spring 2024  
+- [Spring 2024](https://github.com/CHI-CityTech/CHI-StudentResearch/wiki/2024-Spring-Researchers)
 - [Spring 2025](https://github.com/CHI-CityTech/StudentResearch/wiki/2025-Spring-Researchers)
 
