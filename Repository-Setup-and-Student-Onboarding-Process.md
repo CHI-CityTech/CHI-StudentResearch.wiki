@@ -1,6 +1,6 @@
 # **CHI Repository Setup & Student Onboarding Process**
 
-<img src="https://github.com/CHI-CityTech/CHI-Branding/blob/main/images/Tao%20Chi.png" alt="Tao Chi Logo" width="100"/>
+<img src="assets/meta-tao_CHI-white-background.png" alt="Tao Chi Logo" width="100"/>
 
 
 
