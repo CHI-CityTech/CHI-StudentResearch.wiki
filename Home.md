@@ -29,7 +29,7 @@ Welcome! This wiki documents and supports all student research activities under 
 
 ## Frameworks & Guides
 
-- [SRDMPA Framework (Generalized Production & Development)](srdmpa_framework_canonical_document.md)
+- [SRDMPA Framework (Generalized Production & Development)](srdmpa_framework_canonical_document)
 - [CHI GitHub Research Templates](CHI-GitHub-Research-Templates.md)
 - [Issue Template – Master Student Card](IssueTemplate-‐-Master-Student-Card.md)
 
@@ -44,5 +44,5 @@ Welcome! This wiki documents and supports all student research activities under 
 
 ---
 
-**Tip:** Use the sidebar or this page to navigate. For more on the SRDMPA framework, see the [SRDMPA Framework](srdmpa_framework_canonical_document.md).
+**Tip:** Use the sidebar or this page to navigate. For more on the SRDMPA framework, see the [SRDMPA Framework](srdmpa_framework_canonical_document).
 
